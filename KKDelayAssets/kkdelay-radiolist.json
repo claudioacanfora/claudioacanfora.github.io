@@ -479,5 +479,15 @@
 		"feedJSONPath": "result.meta",
 		"country": "🇮🇹 Italy",
 		"website": "https://www.radiosubasio.it/"
+	},
+	{
+		"name": "Disco Studio 54",
+		"streamUrl": "https://maiban00.radioca.st:2199/tunein/maiban00-stream.pls",
+		"logoUrl": "https://discostudio54.com/wp-content/uploads/2023/05/bannerlong.png",
+		"feedUrl": "https://epsilon.shoutca.st/external/rpc.php?callback=&m=streaminfo.get&username=maiban00&charset=&mountpoint=%2Fstream&rid=maiban00%2Fstream&_=1796170628508",
+		"feedFormat": "JSON",
+		"feedJSONPath": "data[0].song",
+		"country": "🇮🇹 Italy",
+		"website": "https://discostudio54.com/"
 	}
 ]
