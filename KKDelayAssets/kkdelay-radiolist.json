@@ -136,7 +136,7 @@
 		"logoUrl": "https://www.radiomeuh.com/apple-icon-120x120.png",
 		"feedUrl": "https://www.radiomeuh.com/storage/curtrack.json",
 		"feedFormat": "JSON",
-		"feedJSONPath": "$.['0'].artist;$.['0'].album;$.['0'].titre",
+		"feedJSONPath": "[0].artist;[0].album;[0].titre",
 		"country": "🇫🇷 France",
 		"website": "http://www.radiomeuh.com"
 	},
