@@ -144,9 +144,9 @@
 		"name": "RMC",
 		"streamUrl": "https://audio.bfmtv.com/rmcradio_128.mp3?aw_0_1st.playerId=RMC_audio_web&aggregator=RMC_audio_web",
 		"logoUrl": "https://rmc.bfmtv.com/assets/v5/images/RMC.1ec2ddf84243302735987726a67abc7a.svg",
-		"feedUrl": "",
-		"feedFormat": "",
-		"feedJSONPath": "",
+		"feedUrl": "https://www.radiomeuh.com/storage/curtrack.json",
+		"feedFormat": "JSON",
+		"feedJSONPath": "artist;titre",
 		"country": "🇫🇷 France",
 		"website": "https://rmc.bfmtv.com"
 	},
