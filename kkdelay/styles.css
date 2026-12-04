@@ -1006,7 +1006,7 @@ h2 span {
   }
 
   .page-width {
-    width: min(100% - 40px, 480px);
+    /* width: min(100% - 40px, 480px);*/
   }
 
   .site-header {
