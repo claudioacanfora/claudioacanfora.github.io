@@ -134,7 +134,7 @@
 		"name": "Radio Meuh",
 		"streamUrl": "https://radiomeuh2.ice.infomaniak.ch/radiomeuh2-128.mp3",
 		"logoUrl": "https://www.radiomeuh.com/apple-icon-120x120.png",
-		"feedUrl": "https://www.radiomeuh.com/player/rtdata/tracks.json",
+		"feedUrl": "https://www.radiomeuh.com/storage/curtrack.json",
 		"feedFormat": "JSON",
 		"feedJSONPath": "[0].artist;[0].album;[0].titre",
 		"country": "🇫🇷 France",
